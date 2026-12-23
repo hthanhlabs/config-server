@@ -8,7 +8,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/thvhdvy/config-repo.git
+          uri: https://github.com/hthanhlabs/config-repo.git
           default-label: main
           username: thvhdvy
           password: ${CONFIG_GIT_TOKEN}
