@@ -1,7 +1,6 @@
 services:
   config-server:
     image: huuthanhmay14th/config-server:latest
-    container_name: config-server
     expose:
       - "8888"
     environment:
